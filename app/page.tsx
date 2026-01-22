@@ -25,7 +25,7 @@ export default function Home() {
             <div
               onClick={() => !item && handleSelect({ id: index })}
               key={item}
-              className={`size-12 border border-white rounded-sm flex items-center justify-center hover:bg-gray-200 ${item && "bg-gray-200"}`}
+              className={`transition active:scale-110  size-12 border border-white rounded-sm flex items-center  justify-center hover:bg-gray-200 ${item && "bg-gray-200"}`}
             >
               <p className="text-black text-base text-center">{item}</p>
             </div>
